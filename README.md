@@ -44,5 +44,7 @@ Most predictive power comes from the area's price level scaled by unit size. Off
 - Estimates only, not valuations
 
 ## Run locally
+```
 pip install -r requirements.txt
 streamlit run app.py
+```
